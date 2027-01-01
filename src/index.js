@@ -34,11 +34,11 @@ async function handleMessage(update, env) {
   const input = message.text.trim();
 
   if (input.startsWith("/start")) {
-    await sendText(env, chatId, "🤖 স্বাগতম! আমি NOBITA AI।\\nবাংলা বা ইংরেজিতে প্রশ্ন করো।\\n\\nকমান্ড: /help");
+    await sendText(env, chatId, "🤖 স্বাগতম! আমি NOBITA AI।\nবাংলা বা ইংরেজিতে প্রশ্ন করো।\n\nকমান্ড: /help");
     return;
   }
   if (input.startsWith("/help")) {
-    await sendText(env, chatId, "NOBITA AI\\n/start — শুরু\\n/help — সাহায্য\\n/about — পরিচিতি\\n/reset — নতুন কথোপকথন\\n/status — অবস্থা");
+    await sendText(env, chatId, "NOBITA AI\n/start — শুরু\n/help — সাহায্য\n/about — পরিচিতি\n/reset — নতুন কথোপকথন\n/status — অবস্থা");
     return;
   }
   if (input.startsWith("/about")) {
