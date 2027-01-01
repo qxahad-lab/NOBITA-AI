@@ -20,7 +20,7 @@ async function telegram(env, method, payload) {
 }
 
 async function sendText(env, chatId, text) {
-  const chunks = String(text || "উত্তর পাওয়া যায়নি।").match(/[\\s\\S]{1,4000}/g) || [];
+  const chunks = String(text || "উত্তর পাওয়া যায়নি।").match(/[\s\S]{1,4000}/g) || [];
   for (const chunk of chunks) {
     await telegram(env, "sendMessage", { chat_id: chatId, text: chunk });
   }
